@@ -1,0 +1,5 @@
+{
+  "name": "Meta CAPI Event Uploader",
+  "description": "A tool to upload offline or custom conversion events to the Meta Conversions API using an Excel or CSV file. This helps improve ad campaign targeting and performance by providing Meta with more data.",
+  "requestFramePermissions": []
+}
